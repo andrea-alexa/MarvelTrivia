@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">TriviaMarvel</string>
+    <string name="Andrea">Andrea Alexandra Nuñez Moran</string>
+    <string name="Antony">Antony Eleazar Tobias Beltran</string>
+    <string name="Lisandro">Jose Lisandro Ramos Dominguez</string>
+    <string name="Desarrolladores">Desarrolladores</string>
+    <string name="btnVolver">Volver</string>
+    <string name="Marvel">Marvel Trivia</string>
+    <string name="MCU">¿Cuánto sabes del MCU?</string>
+    <string name="Nombre">Ingresa tu nombre</string>
+    <string name="Unete">¡Únete a los Vengadores!</string>
+    <string name="btnDesarrolladores">Desarrolladores</string>
+    <string name="Puntaje">Pregunta 1 / 15</string>
+    <string name="Puntaje0">Puntaje: 0</string>
+    <string name="Pregunta">Pregunta aquí</string>
+    <string name="JuegoTerminado">¡Juego terminado!</string>
+    <string name="Jugadores">🏆 Top 5 Jugadores</string>
+    <string name="JugarOtraVez">Jugar de nuevo</string>
+</resources>
